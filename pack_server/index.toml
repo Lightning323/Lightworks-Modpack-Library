@@ -15641,10 +15641,6 @@ hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
 metafile = true
 
 [[files]]
-file = "mods/createkinetic-1.6.0b.jar"
-hash = "d9d0dea37c44e40a1b0a94d2b9fbb932c4eb35d514c03453a9ceb85f9c7c5439"
-
-[[files]]
 file = "mods/creative-mode-tweaks.pw.toml"
 hash = "94ce197469d1eb35d67a935045f8c4d1d228b04a404dd1f511a4229afccb7a23"
 metafile = true
