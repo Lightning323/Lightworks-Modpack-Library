@@ -1,0 +1,13 @@
+name = "Aero Additions"
+filename = "createkinetic-1.7.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/E4S14KY0/versions/IhNHYfYN/createkinetic-1.7.0.jar"
+hash-format = "sha512"
+hash = "a8faab45d488b1eba29edc3fdf5cf82ebf8ae1471e76af70db7bbda1a3c64815b0ab13f15d603241e6a0db46e8f6924c8a4538cbff617a951e1ab48bade5dbab"
+
+[update]
+[update.modrinth]
+mod-id = "E4S14KY0"
+version = "IhNHYfYN"

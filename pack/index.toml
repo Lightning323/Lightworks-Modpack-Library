@@ -15759,6 +15759,11 @@ hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
 
 [[files]]
+file = "mods/lw_aero_addition_lightning.pw.toml"
+hash = "7a0bdedf1e421d768dc2b2552e1921be8f4c811d665f24b60be621e79106a58f"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "ef65836e005bd42a0f40df30a94eba1ad7ee5ed3194b11eafbeadc64edb44252"
 metafile = true
