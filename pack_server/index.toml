@@ -15767,7 +15767,7 @@ metafile = true
 
 [[files]]
 file = "mods/lw_aero_addition_lightning.pw.toml"
-hash = "7a0bdedf1e421d768dc2b2552e1921be8f4c811d665f24b60be621e79106a58f"
+hash = "c57324ec7d8f48564cb796a050d338957f2efa30bf193ccba5ddb1248eb17859"
 metafile = true
 
 [[files]]
