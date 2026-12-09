@@ -657,6 +657,10 @@ file = "config/neutrontools/packs_optional/resource_packs/Deep Grass.zip"
 hash = "4d4eb5575d350e1fbfd346720a2b9b079a7e89f9da098e65fd2711f920f3fd8c"
 
 [[files]]
+file = "config/neutrontools/packs_required/data_packs/Terralith_1.21_v2.5.8.zip"
+hash = "d0f5b0f88152d494cb51c6c06f2b5e52617df9860b2f383d00c85338d81ab164"
+
+[[files]]
 file = "config/neutrontools/packs_required/data_packs/terranova/data/CREDIT.txt"
 hash = "50f33c6cabad069e11f03a7a0401366ad4d6db0ada59964858344cff2e8ea4c4"
 
